@@ -14,7 +14,7 @@
   <img alt="platform" src="https://img.shields.io/badge/platform-win%20%7C%20linux%20%7C%20macos-lightgrey">
   <img alt="node" src="https://img.shields.io/badge/node-%3E%3D20-brightgreen">
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-blue"></a>
-  <img alt="tests" src="https://img.shields.io/badge/tests-169%2F169-brightgreen">
+  <img alt="tests" src="https://img.shields.io/badge/tests-57%2F57-brightgreen">
   <img alt="version" src="https://img.shields.io/badge/version-0.2.1-blue">
 </p>
 
